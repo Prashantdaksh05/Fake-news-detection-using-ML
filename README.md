@@ -107,7 +107,7 @@ Access the application in your web browser by navigating to `http://localhost:50
 ---
 
 **Author**
-- Prashant kumar Prajapati (https://github.com/Nikhilgurjarji)
+- Prashant kumar Prajapati [https://github.com/Prashantdaksh05]
 
 - If you have any questions or need further assistance, feel free to contact us at prashantprajapati052005@gmail.com
 
